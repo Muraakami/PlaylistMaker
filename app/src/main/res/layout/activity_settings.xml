@@ -51,7 +51,7 @@
                 android:id="@+id/settingsSwitchTheme"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_gravity="end"
+                android:layout_gravity="end|center"
                 android:checked="true"
                 style="@style/menuSettingsItemsSwitch"/>
         </FrameLayout>
@@ -73,7 +73,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:src="@drawable/ic_share"
-                android:layout_gravity="end"
+                android:layout_gravity="end|center"
                 style="@style/menuSettingsItemsIcons"/>
         </FrameLayout>
         <FrameLayout
@@ -94,7 +94,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:src="@drawable/ic_support"
-                android:layout_gravity="end"
+                android:layout_gravity="end|center"
                 style="@style/menuSettingsItemsIcons"/>
         </FrameLayout>
         <FrameLayout
@@ -115,7 +115,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:src="@drawable/ic_arrow_forward"
-                android:layout_gravity="end"
+                android:layout_gravity="end|center"
                 style="@style/menuSettingsItemsIcons"/>
         </FrameLayout>
     </LinearLayout>

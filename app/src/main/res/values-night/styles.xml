@@ -88,6 +88,26 @@
 
     <style name="menuSearchEraseButton">
         <item name="tint">@color/blackYP</item>
-        <item name="android:background">@color/whiteYP</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="mainTextTrackCard">
+        <item name="android:textColor">@color/whiteYP</item>
+        <item name="fontFamily">@font/ys_display_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="fontWeight">400</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="sideTextTrackCard">
+        <item name="android:textColor">@color/whiteYP</item>
+        <item name="fontFamily">@font/ys_display_regular</item>
+        <item name="android:textSize">@dimen/text_side_small</item>
+        <item name="fontWeight">400</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="elementsTrackCard">
+        <item name="android:tint">@color/whiteYP</item>
     </style>
 </resources>
