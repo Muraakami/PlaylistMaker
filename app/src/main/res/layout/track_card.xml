@@ -10,8 +10,8 @@
 
     <ImageView
         android:id="@+id/imageTrack"
-        android:layout_width="wrap_content"
-        android:layout_height="match_parent"
+        android:layout_width="@dimen/track_card_size_image"
+        android:layout_height="@dimen/track_card_size_image"
         android:layout_gravity="center" />
 
     <LinearLayout
@@ -20,9 +20,7 @@
         android:layout_weight="1"
         android:orientation="vertical"
         android:layout_gravity="center"
-        android:gravity="start|center"
-        android:layout_marginHorizontal="@dimen/track_card_text_margin_horizontal"
-        android:layout_marginVertical="@dimen/track_card_text_margin_vertical">
+        android:layout_marginHorizontal="@dimen/track_card_text_margin_horizontal">
         <TextView
             android:id="@+id/trackName"
             android:layout_width="match_parent"

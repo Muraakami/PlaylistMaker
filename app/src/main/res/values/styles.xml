@@ -86,7 +86,7 @@
 
     <style name="menuSearchEraseButton">
         <item name="tint">@color/grayYP</item>
-        <item name="android:background">@color/grayLightYP</item>
+        <item name="android:background">@android:color/transparent</item>
     </style>
 
     <style name="trackCard">

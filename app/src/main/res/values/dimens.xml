@@ -16,12 +16,22 @@
     <dimen name="settings_menu_item_padding_vertical">21dp</dimen>
 
     <dimen name="searching_menu_recycler_margin_top">16dp</dimen>
+    <dimen name="search_menu_margin">4dp</dimen>
+    <dimen name="search_menu_margin_horizontal_search">16dp</dimen>
+    <dimen name="search_menu_margin_vertical_search">8dp</dimen>
+    <dimen name="search_menu_height_search_line">36dp</dimen>
+    <dimen name="search_menu_image_margin_start">12dp</dimen>
+    <dimen name="search_menu_image_margin_end">8dp</dimen>
+    <dimen name="search_menu_button_padding">12dp</dimen>
+    <dimen name="search_menu_list_margin_top">16dp</dimen>
+    <dimen name="search_menu_icon_search">16dp</dimen>
 
     <dimen name="track_card_padding_start">13dp</dimen>
     <dimen name="track_card_padding_end">12dp</dimen>
-    <dimen name="track_card_padding_vertical">13dp</dimen>
+    <dimen name="track_card_padding_vertical">8dp</dimen>
 
     <dimen name="track_card_text_margin_horizontal">8dp</dimen>
-    <dimen name="track_card_text_margin_vertical">6dp</dimen>
+    <dimen name="track_card_text_margin_vertical">14dp</dimen>
+    <dimen name="track_card_size_image">45dp</dimen>
 
 </resources>
