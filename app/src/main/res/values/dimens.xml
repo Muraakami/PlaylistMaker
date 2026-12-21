@@ -5,6 +5,7 @@
     <dimen name="icon_and_text_padding">8dp</dimen>
     <dimen name="text_size">22sp</dimen>
     <dimen name="text_size_small">16sp</dimen>
+    <dimen name="text_side_small">11sp</dimen>
     <dimen name="button_height">0dp</dimen>
 
     <dimen name="padding_horizontal">16dp</dimen>
@@ -13,4 +14,14 @@
     <dimen name="settings_button_back_size">48dp</dimen>
     <dimen name="settings_menu_item_padding_horizontal">16dp</dimen>
     <dimen name="settings_menu_item_padding_vertical">21dp</dimen>
+
+    <dimen name="searching_menu_recycler_margin_top">16dp</dimen>
+
+    <dimen name="track_card_padding_start">13dp</dimen>
+    <dimen name="track_card_padding_end">12dp</dimen>
+    <dimen name="track_card_padding_vertical">13dp</dimen>
+
+    <dimen name="track_card_text_margin_horizontal">8dp</dimen>
+    <dimen name="track_card_text_margin_vertical">6dp</dimen>
+
 </resources>
