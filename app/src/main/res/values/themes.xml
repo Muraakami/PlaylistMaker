@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PlaylistMaker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:background">@color/blueYP</item>
+        <item name="android:textColor">@color/whiteYP</item>
+    </style>
+
+    <style name="SettingsTheme">
+        <item name="android:background">@color/whiteYP</item>
+    </style>
+
+    <style name="SearchTheme">
+        <item name="android:background">@color/whiteYP</item>
+    </style>
+</resources>
